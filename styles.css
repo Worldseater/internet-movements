@@ -647,3 +647,82 @@ a:focus-visible {
   background: #000;
 }
 @media(max-width:500px){.nav-links{gap:6px}.service-picker nav{justify-content:space-between;gap:6px}}
+
+
+.mobile-nav-row {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .site-nav[data-mobile-menu]:has(.mobile-nav-toggle:focus-visible),
+  .site-nav[data-mobile-menu][data-menu-open] {
+    opacity: 1;
+  }
+
+  .site-nav[data-mobile-menu] .mobile-nav-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: calc(var(--menu-height) - 1px);
+  }
+
+  .mobile-nav-row > a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .mobile-nav-toggle {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    color: #000;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .mobile-nav-toggle:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: -2px;
+  }
+
+  .mobile-nav-toggle span {
+    grid-area: 1 / 1;
+    width: 24px;
+    height: 1px;
+    background: currentColor;
+    transition: transform var(--motion-duration) var(--motion-easing);
+  }
+
+  .mobile-nav-toggle span:first-child { transform: translateY(-4px); }
+  .mobile-nav-toggle span:last-child { transform: translateY(4px); }
+  .mobile-nav-toggle[aria-expanded="true"] span:first-child { transform: rotate(45deg); }
+  .mobile-nav-toggle[aria-expanded="true"] span:last-child { transform: rotate(-45deg); }
+
+  .site-nav[data-mobile-menu] .nav-links {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: none;
+    width: 100%;
+    min-height: 0;
+    max-height: calc(100dvh - var(--menu-height));
+    overflow-y: auto;
+    padding-inline: var(--page-gutter);
+    background: #fff;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 20%);
+  }
+
+  .site-nav[data-menu-open] .nav-links { display: block; }
+  .site-nav[data-mobile-menu] .nav-links li:first-child { display: none; }
+
+  .site-nav[data-mobile-menu] .nav-links a {
+    min-height: 52px;
+    padding-inline: 8px;
+    border-top: 1px solid #000;
+    font-size: 18px;
+  }
+}

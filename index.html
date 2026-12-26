@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css" />
     <link rel="stylesheet" href="styles.css" />
     <script src="intro.js" defer></script>
+    <script src="mobile-menu.js" defer></script>
     <script src="vendor/swiper/swiper-bundle.min.js" defer></script>
     <script src="feature-slider.js" defer></script>
     <script src="service-picker.js" defer></script>
@@ -295,7 +296,14 @@
     </header>
 
     <nav class="site-nav" id="menu" tabindex="-1" aria-label="Главная навигация">
-      <ul class="nav-links wrap">
+      <div class="mobile-nav-row wrap">
+        <a href="#top"><img class="menu-brand" src="img/header-im.svg" alt="Internet Movements — наверх" width="40" height="37" /></a>
+        <button class="mobile-nav-toggle" type="button" aria-controls="primary-nav-links" aria-expanded="false" aria-label="Открыть меню">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <ul class="nav-links wrap" id="primary-nav-links">
         <li><a href="#top"><img class="menu-brand" src="img/header-im.svg" alt="Internet Movements — наверх" width="40" height="37" /></a></li>
         <li><a href="#main">Главная</a></li>
         <li><a href="#services">Услуги</a></li>

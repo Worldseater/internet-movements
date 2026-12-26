@@ -8,20 +8,32 @@ const paintStudy = document.querySelector('.paint-study');
 const paintReference = paintStudy.querySelector('.paint-reference');
 let brushRun = 0;
 
-function playBrush() {
+async function playBrush() {
   if (reducedMotion.matches) return;
   const run = ++brushRun;
-  brand.classList.remove('brush-intro');
-  void brand.offsetWidth;
   paintReference.hidden = true;
   paintReference.currentTime = 0;
   paintReference.playbackRate = 1.35;
+
+  let timeout;
+  let useVideo = false;
+  try {
+    useVideo = await Promise.race([
+      paintReference.play().then(() => true),
+      new Promise(resolve => {
+        timeout = window.setTimeout(() => resolve(false), 650);
+      }),
+    ]);
+  } catch {
+    // When playback is unavailable, the inline SVG is the only brush.
+  } finally {
+    window.clearTimeout(timeout);
+  }
+
+  if (run !== brushRun || reducedMotion.matches || window.scrollY) return;
+  if (!useVideo) paintReference.pause();
+  paintReference.hidden = !useVideo;
   brand.classList.add('brush-intro');
-  paintReference.play().then(() => {
-    if (run === brushRun) paintReference.hidden = false;
-  }).catch(() => {
-    // The inline brush illustration covers unavailable video playback.
-  });
 }
 
 function finishBrush() {
@@ -31,11 +43,15 @@ function finishBrush() {
   brand.classList.remove('brush-intro');
 }
 
-paintReference.addEventListener('error', () => { paintReference.hidden = true; });
+paintReference.addEventListener('error', () => {
+  if (brand.classList.contains('brush-intro') && !paintReference.hidden) finishBrush();
+});
 motto.addEventListener('animationend', event => {
   if (event.animationName === 'paint-caption') finishBrush();
 });
-window.addEventListener('scroll', finishBrush, { passive: true });
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 0) finishBrush();
+}, { passive: true });
 reducedMotion.addEventListener('change', finishBrush);
 if (!window.scrollY && (!location.hash || location.hash === '#top')) playBrush();
 const scrollResponseTime = 165;

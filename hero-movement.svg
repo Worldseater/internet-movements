@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="680" viewBox="0 0 760 680" role="img" aria-labelledby="title desc">
+  <title id="title">Сайт на компьютере и телефоне</title>
+  <desc id="desc">Один сайт показан в окне браузера и на экране телефона. На обоих видны услуги и кнопка заявки; широкая чёрная линия связывает два устройства.</desc>
+  <rect x="57" y="72" width="605" height="465" fill="#fff" stroke="#000" stroke-width="3"/>
+  <path d="M57 132H662" fill="none" stroke="#000" stroke-width="3"/>
+  <text x="105" y="231" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#000">Ваш сайт</text>
+  <text x="105" y="293" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#000">Услуги</text>
+  <rect x="105" y="319" width="177" height="72" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="127" y="365" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#000">Услуга 1</text>
+  <rect x="306" y="319" width="177" height="72" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="328" y="365" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#000">Услуга 2</text>
+  <rect x="105" y="441" width="247" height="65" fill="#000"/>
+  <text x="228.5" y="483" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#fff" text-anchor="middle">Оставить заявку</text>
+  <rect x="478" y="247" width="221" height="365" fill="#fff" stroke="#000" stroke-width="4"/>
+  <rect x="495" y="265" width="187" height="327" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="512" y="329" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#000">Ваш сайт</text>
+  <rect x="512" y="354" width="153" height="47" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="525" y="384" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#000">Услуга 1</text>
+  <rect x="512" y="414" width="153" height="47" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="525" y="444" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#000">Услуга 2</text>
+  <rect x="512" y="499" width="153" height="56" fill="#000"/>
+  <text x="588.5" y="535" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#fff" text-anchor="middle">Заявка</text>
+  <path d="M 134 576 C 226 658 352 644 420 586 C 474 541 518 643 593 647 C 658 650 705 619 724 564"
+        fill="none" stroke="#000" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

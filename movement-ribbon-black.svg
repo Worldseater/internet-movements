@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Чёрная лента движения</title>
+  <desc id="desc">Широкая чёрная линия плавно извивается и образует крупные открытые петли на белом фоне.</desc>
+  <rect width="1200" height="900" fill="#fff"/>
+  <path
+    d="M 281 742
+       C 202 681 208 546 248 454
+       C 293 352 378 328 433 387
+       C 485 445 467 560 554 578
+       C 633 594 698 511 696 439
+       C 696 361 623 323 553 352
+       C 484 380 456 485 382 476
+       C 307 467 306 340 371 256
+       C 434 174 550 155 636 209
+       C 726 266 721 373 830 393
+       C 921 410 994 331 991 245
+       C 988 173 942 124 875 116"
+    fill="none"
+    stroke="#000"
+    stroke-width="88"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>
